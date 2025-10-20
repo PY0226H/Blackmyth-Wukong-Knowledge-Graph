@@ -1,0 +1,2 @@
+cypher-shell -f build_monkey.cypher
+cypher-shell -f sample_monkey.cypher

@@ -1,0 +1,6 @@
+id,active,effectiveTime,moduleId,characteristicTypeId,modifierId,history,sourceId,destinationId,rolegroup
+6001,1,20240101,1,1,1,initial,1001,3001,1
+6002,1,20240101,1,1,1,initial,1001,3002,1
+6003,1,20240101,1,1,1,initial,1002,3003,1
+6004,1,20240101,1,1,1,initial,1003,3004,1
+6005,1,20240101,1,1,1,initial,1004,3005,1 
